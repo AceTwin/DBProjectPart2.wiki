@@ -4,7 +4,7 @@ Welcome to the DBProjectPart2 wiki!
 We chose to use the programming language Python, as it is an easy-to-use and intuitive language which we have used in previous classes. It is additionally a well-documented language on the Internet, so when we want to add further functionality we will be able to do so easily. We additionally chose Flask as the web framework due to its good documentation. We’re using Ubuntu as our OS, as we have a great deal of familiarity with it from past classes. We chose sqlite3 for our database due to its compatibility with Flask. 
 
 # Description of Tools and Installation Procedures
-## `Tools
+## Tools
 ### OS
 Ubuntu 16.04.1
 Check os in linux: uname -a
